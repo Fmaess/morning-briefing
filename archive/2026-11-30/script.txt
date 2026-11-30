@@ -1,0 +1,41 @@
+Morning, champ. It's Monday. Let's pretend we're excited.
+
+Today's thesis: risk assets are ripping on an AI rebound, but the bond market and the dollar are quietly sending a very different message, and Europe sits right in the middle.
+
+Start with Asia. The Kospi jumped four point eight percent, the Nikkei rose two point three, and the Kospi is up more than nine percent in five days. The Nikkei is up more than six. That is a chip and AI trade, with Nvidia back under the microscope and Jensen Huang headed to Washington. US futures agree: Nasdaq futures are up one point two percent, after the Nasdaq 100 gained two point six on Friday. The VIX collapsed another eleven percent to about twenty-three point eight. It has fallen by a third in a week.
+
+[pause]
+
+But the rally is not clean. China's factory sector contracted again in November, on weak domestic demand and elevated costs. Hong Kong and Shanghai are still up, roughly one percent, but that looks like relief, not conviction. And the US ten-year yield rose almost nine basis points on Friday, to four point nine percent. The dollar is hovering near a twenty-month high on hawkish Fed bets. Euro-dollar is down to one point zero nine.
+
+So here's the chain. Stocks surge, financial conditions loosen, the Fed has less reason to ease, yields climb, the dollar firms, and that tightens conditions again. A rally that fights its own funding cost. One headline over the weekend made the point: rebounds tend to give way to lower lows when they happen while the Fed is raising rates. That is a view, not a law, but it is the tension to watch.
+
+Japan adds a second layer. The Bank of Japan's Ueda flagged a strong chance of a December hike, and a board member said rates could reach two point two five percent next year. Japanese producer prices are running about seven percent, driven by AI demand, oil and a weak yen. The yen is still near one fifty-nine against the dollar. So Japan is exporting reflation while its own regional banks struggle with rising rates. If the BOJ moves and the yen snaps back, the Nikkei's strength becomes a crowded trade unwinding. That is the risk.
+
+Now oil. Brent is down three point seven percent, but still around ninety-two dollars. A third tanker reportedly hit a mine in the Strait of Hormuz, and shipping remains below prewar levels. So the dip looks like positioning, not a solved supply problem. Elevated energy costs feed into margins and inflation, which is exactly why Bund yields are rising. The ten-year Bund is at three point three percent, up three basis points, and the two-year is at three point one. European gas fell four point seven percent but sits above eighty dollars-equivalent levels that still squeeze industrial costs. UK surveys already show business optimism crimped by cost pressure.
+
+Gold up one percent and copper up almost two percent tell the same split story. Gold says some investors are hedging. Copper says others are betting on growth, even with China contracting.
+
+So what does Europe do today? Historically, on days with this setup, the Stoxx 600 has tended to open higher, around half a percent, mostly thanks to the Nikkei and Friday's S&P. That is a rule of thumb, not a forecast, and it explains only a modest share of the variation.
+
+The sector read follows the same logic. Historically, tech has tended to outperform on a strong Nikkei, though Friday's US rally cuts against it. Industrials have tended to benefit, and so have resources, helped by Hang Seng strength and copper. The laggards in this pattern: real estate, which hates higher yields and a strong Nikkei; utilities and telecoms, the classic funding sources when risk appetite returns; and healthcare, which has historically lagged when the Kospi surges. The question is whether that is temporary rotation out of defensives or something more structural. With yields near these levels, I would lean temporary.
+
+Politics adds a small tailwind. The conservative win in Spain removes a leftist government and a Trump critic. Markets may read that as friendlier policy, but that is a political call, not a data point.
+
+What would change the picture? A sharp move higher in US yields, a hawkish surprise from the BOJ, or another shipping incident in Hormuz.
+
+[pause]
+
+The takeaway: stocks are celebrating, bonds are not, and today Europe gets to decide who is right.
+
+That's the tape. Now go make your risk manager proud.
+
+===SHOWNOTES===
+- Core chain: AI and chip rally in Asia (Kospi plus 4.8 percent, Nikkei plus 2.3 percent) leads to US futures higher and the VIX near 23.8, but the US 10-year at 4.94 percent (plus 8.8 basis points) and the dollar near a 20-month high push back.
+- China: factory activity contracted again in November, so the Hong Kong (plus 0.8 percent) and Shanghai (plus 1.1 percent) gains look like relief.
+- Japan: BOJ signals a likely December hike, possibly 2.25 percent next year. Producer prices are around 7 percent. A yen reversal is a risk for the crowded Nikkei trade.
+- Energy: Brent minus 3.7 percent to about 91.9 dollars, but a third tanker hit a mine in Hormuz, so supply risk persists. TTF gas minus 4.7 percent.
+- Europe rates: Bund 10-year 3.33 percent (plus 3 basis points), 2-year 3.08 percent. UK business optimism hurt by cost pressure.
+- Sensitivity model (historical rule of thumb, R-squared 0.22): Stoxx 600 about plus 54 basis points. Tech, industrials and resources favored. Healthcare, real estate, telecom and utilities lag.
+- Gold up 1.0 percent and copper up 1.8 percent: hedging and growth bets coexisting.
+- Spain: conservative election win, Sánchez defeated. No earnings reported since yesterday.

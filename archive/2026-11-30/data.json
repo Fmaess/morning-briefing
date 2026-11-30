@@ -1,0 +1,708 @@
+{
+ "datum": "Monday, 30 November 2026",
+ "maerkte": {
+  "asien": [
+   {
+    "name": "Nikkei 225",
+    "ticker": "^N225",
+    "last": 60039.9297,
+    "as_of": "2026-11-30",
+    "change_pct": 2.26,
+    "change_5d_pct": 6.38
+   },
+   {
+    "name": "Hang Seng",
+    "ticker": "^HSI",
+    "last": 22864.9805,
+    "as_of": "2026-11-30",
+    "change_pct": 0.75,
+    "change_5d_pct": 2.15
+   },
+   {
+    "name": "Shanghai Composite",
+    "ticker": "000001.SS",
+    "last": 3646.5435,
+    "as_of": "2026-11-30",
+    "change_pct": 1.11,
+    "change_5d_pct": 3.04
+   },
+   {
+    "name": "Kospi",
+    "ticker": "^KS11",
+    "last": 5150.3799,
+    "as_of": "2026-11-30",
+    "change_pct": 4.77,
+    "change_5d_pct": 9.38
+   },
+   {
+    "name": "ASX 200",
+    "ticker": "^AXJO",
+    "last": 8929.0,
+    "as_of": "2026-11-30",
+    "change_pct": 1.08,
+    "change_5d_pct": 4.18
+   }
+  ],
+  "usa": [
+   {
+    "name": "S&P 500",
+    "ticker": "^GSPC",
+    "last": 7297.4902,
+    "as_of": "2026-11-27",
+    "change_pct": 1.6,
+    "change_5d_pct": 1.7
+   },
+   {
+    "name": "Nasdaq 100",
+    "ticker": "^NDX",
+    "last": 26726.3906,
+    "as_of": "2026-11-27",
+    "change_pct": 2.61,
+    "change_5d_pct": 0.79
+   },
+   {
+    "name": "S&P 500 Future",
+    "ticker": "ES=F",
+    "last": 7366.0,
+    "as_of": "2026-11-30",
+    "change_pct": 0.79,
+    "change_5d_pct": 6.21
+   },
+   {
+    "name": "Nasdaq Future",
+    "ticker": "NQ=F",
+    "last": 27096.5,
+    "as_of": "2026-11-30",
+    "change_pct": 1.24,
+    "change_5d_pct": 7.84
+   }
+  ],
+  "europa": [
+   {
+    "name": "Euro Stoxx 50",
+    "ticker": "^STOXX50E",
+    "last": 6089.2002,
+    "as_of": "2026-11-27",
+    "change_pct": 1.24,
+    "change_5d_pct": 2.48
+   },
+   {
+    "name": "DAX",
+    "ticker": "^GDAXI",
+    "last": 25441.2402,
+    "as_of": "2026-11-27",
+    "change_pct": 0.9,
+    "change_5d_pct": 2.57
+   },
+   {
+    "name": "Stoxx 600",
+    "ticker": "^STOXX",
+    "last": 643.85,
+    "as_of": "2026-11-27",
+    "change_pct": 1.08,
+    "change_5d_pct": 2.91
+   }
+  ],
+  "zinsen": [
+   {
+    "name": "US 10J Rendite",
+    "ticker": "^TNX",
+    "last": 4.936,
+    "as_of": "2026-11-27",
+    "change_bp": 8.8
+   },
+   {
+    "name": "US 5J Rendite",
+    "ticker": "^FVX",
+    "last": 4.746,
+    "as_of": "2026-11-27",
+    "change_bp": 8.6
+   },
+   {
+    "name": "Bund 2J Rendite",
+    "ticker": "BBSIS.D.I.ZAR.ZI.EUR.S1311.B.A604.R02XX.R.A.A._Z._Z.A",
+    "last": 3.08,
+    "as_of": "2026-11-27",
+    "change_bp": 2.0,
+    "quelle": "Deutsche Bundesbank (Umlaufrendite, Stand Vortag)"
+   },
+   {
+    "name": "Bund 10J Rendite",
+    "ticker": "BBSIS.D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A",
+    "last": 3.33,
+    "as_of": "2026-11-27",
+    "change_bp": 3.0,
+    "quelle": "Deutsche Bundesbank (Umlaufrendite, Stand Vortag)"
+   }
+  ],
+  "rohstoffe": [
+   {
+    "name": "Brent",
+    "ticker": "BZ=F",
+    "last": 91.9,
+    "as_of": "2026-11-30",
+    "change_pct": -3.71,
+    "change_5d_pct": -0.72
+   },
+   {
+    "name": "TTF Gas",
+    "ticker": "TTF=F",
+    "last": 83.196,
+    "as_of": "2026-11-27",
+    "change_pct": -4.7,
+    "change_5d_pct": -1.49
+   },
+   {
+    "name": "Gold",
+    "ticker": "GC=F",
+    "last": 3676.0,
+    "as_of": "2026-11-30",
+    "change_pct": 1.0,
+    "change_5d_pct": 4.57
+   },
+   {
+    "name": "Kupfer",
+    "ticker": "HG=F",
+    "last": 5.614,
+    "as_of": "2026-11-30",
+    "change_pct": 1.76,
+    "change_5d_pct": 2.5
+   }
+  ],
+  "devisen": [
+   {
+    "name": "EUR/USD",
+    "ticker": "EURUSD=X",
+    "last": 1.0922,
+    "as_of": "2026-11-30",
+    "change_pct": -0.46,
+    "change_5d_pct": -0.45
+   },
+   {
+    "name": "USD/JPY",
+    "ticker": "JPY=X",
+    "last": 159.476,
+    "as_of": "2026-11-30",
+    "change_pct": 0.12,
+    "change_5d_pct": 0.34
+   },
+   {
+    "name": "USD/CNY",
+    "ticker": "CNY=X",
+    "last": 6.6528,
+    "as_of": "2026-11-30",
+    "change_pct": -0.17,
+    "change_5d_pct": -0.36
+   }
+  ],
+  "volatilitaet": [
+   {
+    "name": "VIX",
+    "ticker": "^VIX",
+    "last": 23.81,
+    "as_of": "2026-11-27",
+    "change_pct": -11.16,
+    "change_5d_pct": -33.66
+   }
+  ]
+ },
+ "nachrichten": [
+  {
+   "source": "Investing.com",
+   "title": "Morning Bid: Mr Huang goes to Washington",
+   "summary": "",
+   "time_utc": "2026-11-30T05:36:19+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+   "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+   "time_utc": "2026-11-30T05:28:42+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Asia shares bounce, Nvidia under the microscope",
+   "summary": "",
+   "time_utc": "2026-11-30T05:18:21+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+   "summary": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
+   "time_utc": "2026-11-30T05:11:28+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+   "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+   "time_utc": "2026-11-30T05:01:00+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+   "time_utc": "2026-11-30T04:20:43+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+   "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+   "time_utc": "2026-11-30T04:12:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+   "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+   "time_utc": "2026-11-30T03:30:00+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "BOJ chief signals strong chance of December rate hike",
+   "summary": "",
+   "time_utc": "2026-11-30T03:18:27+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "China’s factory sector stays in reverse, contracts for fourth time in five months",
+   "summary": "",
+   "time_utc": "2026-11-30T03:00:39+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "China's factory activity contracts for a second month in November as economy falters",
+   "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
+   "time_utc": "2026-11-30T02:47:28+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+   "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+   "time_utc": "2026-11-30T02:34:00+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Australia’s financial system faces rising risks from AI, central banker says",
+   "summary": "",
+   "time_utc": "2026-11-30T02:24:21+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+   "summary": "",
+   "time_utc": "2026-11-30T01:48:41+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "What is China’s ’national team’ and can it stop the stock market slide?",
+   "summary": "",
+   "time_utc": "2026-11-30T01:12:39+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Rising cost pressures crimp UK business optimism, surveys show",
+   "summary": "",
+   "time_utc": "2026-11-30T00:06:22+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Centre-right leader Feijoo, Spain’s likely next prime minister",
+   "summary": "",
+   "time_utc": "2026-11-29T23:54:18+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+   "time_utc": "2026-11-29T23:43:42+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+   "time_utc": "2026-11-29T23:03:44+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+   "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+   "time_utc": "2026-11-29T22:26:45+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+   "summary": "",
+   "time_utc": "2026-11-29T22:06:18+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+   "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+   "time_utc": "2026-11-29T19:55:37+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+   "summary": "“My wife stopped working outside the home in 1970.”",
+   "time_utc": "2026-11-29T19:15:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+   "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+   "time_utc": "2026-11-29T19:00:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+   "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
+   "time_utc": "2026-11-29T16:01:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+   "summary": "“Retirement is a financial status, not an age.”",
+   "time_utc": "2026-11-29T15:45:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+   "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+   "time_utc": "2026-11-29T15:15:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+   "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+   "time_utc": "2026-11-29T14:00:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
+   "summary": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’",
+   "time_utc": "2026-11-29T13:34:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+   "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
+   "time_utc": "2026-11-29T12:36:00+00:00"
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Tata Sons IPO hangs in balance as board holds crunch meeting",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japanese companies feel heat from Chinese rivals worldwide, data shows",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "North Korea's Kim Jong Un to visit China 'soon' at invitation of Xi",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Nuclear power plants in Japan face risk of data breaches",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japanese companies aim to spur tourist spending under new tax-free system",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Approval of Japan's Takaichi slips to 60% but tops 50% for 14th month",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Philippines tests Trump's 'historic' security pledges",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan's regional banks roiled by rising rates after three-decade lull",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Taiwan's party chairs are the big local election winners",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan's China imports to top $188bn in 2026, led by electronics and autos",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "'Plan B' spreads as countries hedge against great-power deals",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "A school for North Korean defector children tests South Korean tolerance",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "From family noodle stall to three Michelin stars",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Who benefits most from Singapore's Saudi oil deal?",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Mitsubishi Corp. sidesteps China risk with Uzbekistan tungsten deal",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Through the Lens: Taiwan's democratic spectacle",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Conservatives wipe out Labor in Australian state election",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan looks to space for security with defense force update",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Century-old Hong Kong teahouse reinvents 'yum cha' after dark",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Australian state election provides 'dry run' for federal contest",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Hitachi shares stagnate as investors seek fresher growth story",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Tokyo leads world in office rent, price growth as employers vie for prime space",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan's recruitment of foreign truck drivers at just 4% of goal",
+   "summary": "",
+   "time_utc": null
+  }
+ ],
+ "earnings": [],
+ "sensitivitaeten": {
+  "hinweis": "Historische Daumenregel aus Tagesdaten, keine Prognose der Eröffnung.",
+  "faktoren_heute": {
+   "Nikkei": 2.28,
+   "Hang Seng": 0.75,
+   "Kospi": 4.75,
+   "S&P 500 (Vortag)": 1.6,
+   "Brent (Vortag)": 0.88,
+   "US 10J Rendite (Vortag)": 8.8,
+   "USD/JPY (Vortag)": 0.04
+  },
+  "faktoren_einheit": "Renditen in %, Renditeänderungen in bp",
+  "ergebnisse": [
+   {
+    "ziel": "Stoxx 600 (gesamt)",
+    "erwarteter_effekt_bp": 54.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": 31.0,
+      "t_stat": 6.1
+     },
+     {
+      "faktor": "S&P 500 (Vortag)",
+      "effekt_bp": 21.0,
+      "t_stat": 4.4
+     }
+    ],
+    "r2": 0.22
+   },
+   {
+    "ziel": "Gesundheit vs. Markt",
+    "erwarteter_effekt_bp": -35.0,
+    "treiber": [
+     {
+      "faktor": "Kospi",
+      "effekt_bp": -28.0,
+      "t_stat": -3.4
+     }
+    ],
+    "r2": 0.08
+   },
+   {
+    "ziel": "Technologie vs. Markt",
+    "erwarteter_effekt_bp": 32.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": 25.0,
+      "t_stat": 3.4
+     },
+     {
+      "faktor": "S&P 500 (Vortag)",
+      "effekt_bp": -15.0,
+      "t_stat": -2.2
+     }
+    ],
+    "r2": 0.07
+   },
+   {
+    "ziel": "Immobilien vs. Markt",
+    "erwarteter_effekt_bp": -25.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": -25.0,
+      "t_stat": -3.8
+     },
+     {
+      "faktor": "US 10J Rendite (Vortag)",
+      "effekt_bp": -18.0,
+      "t_stat": -3.1
+     }
+    ],
+    "r2": 0.05
+   },
+   {
+    "ziel": "Telekom vs. Markt",
+    "erwarteter_effekt_bp": -24.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": -30.0,
+      "t_stat": -4.8
+     }
+    ],
+    "r2": 0.08
+   },
+   {
+    "ziel": "Versorger vs. Markt",
+    "erwarteter_effekt_bp": -21.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": -24.0,
+      "t_stat": -3.8
+     },
+     {
+      "faktor": "Kospi",
+      "effekt_bp": 20.0,
+      "t_stat": 2.3
+     }
+    ],
+    "r2": 0.07
+   },
+   {
+    "ziel": "Industrie vs. Markt",
+    "erwarteter_effekt_bp": 21.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": 18.0,
+      "t_stat": 4.1
+     }
+    ],
+    "r2": 0.06
+   },
+   {
+    "ziel": "Rohstoffe vs. Markt",
+    "erwarteter_effekt_bp": 20.0,
+    "treiber": [
+     {
+      "faktor": "S&P 500 (Vortag)",
+      "effekt_bp": -28.0,
+      "t_stat": -3.4
+     },
+     {
+      "faktor": "Hang Seng",
+      "effekt_bp": 17.0,
+      "t_stat": 7.2
+     }
+    ],
+    "r2": 0.1
+   }
+  ]
+ }
+}

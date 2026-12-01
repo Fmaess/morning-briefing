@@ -1,0 +1,47 @@
+What's up, chief. Asia didn't sleep, so neither did we.
+
+Today's thesis: the chip boom is still carrying risk appetite, but oil just handed the market a gift, and the dollar and a jobs report are standing in the way of a clean Santa rally.
+
+Start with Korea. The Kospi jumped one point two percent, and it's up five and a half percent over the past week. The reason is concrete: South Korea's November exports doubled to a record on the chip boom. That is real demand showing up in real trade data, not sentiment. And Seoul is also signaling it's ready to intervene with a bigger market stabilization fund, which tells you officials see volatility as a live risk.
+
+Japan joined in. The Nikkei rose half a percent, helped by Japanese third-quarter capex up five point four percent year on year. Companies are spending, and that supports machinery and automation names.
+
+But China told a different story. The Hang Seng fell zero point six percent and Shanghai slipped zero point seven. Private factory activity expanded at its slowest pace in three months. On top of that, Beijing is tightening outbound investment rules and restricting exports of humanoid robots and the underlying technology. So Asia split in two: chip exporters rally, China's domestic picture cools and gets more inward-looking. For Europe, that matters most for luxury and autos with China exposure, and for industrial names that sell into Chinese capex.
+
+Now the big swing factor: oil. Brent is down more than six percent this morning to about ninety dollars. November was the worst month for crude since March twenty twenty. But the context is a war with Iran that has drawn in Gulf states, and the Houthis fired cruise missiles toward Riyadh. And OPEC cohesion is being questioned after the Emirates left in May. So the drop is real, but the risk premium hasn't gone away.
+
+[pause]
+
+Here's why it matters. Lower oil eases margin pressure for airlines, chemicals and consumer companies. It trims the inflation impulse, and that helps bond yields. Bund ten-year yields eased two basis points to three point three percent, and the US ten-year sits near four point nine percent, slightly lower. For small and mid caps, that is breathing room on funding costs.
+
+But the dollar is the complication. The dollar is wobbling near a twenty-month high ahead of US labor data. Euro-dollar is down to one point zero nine, and dollar-yen is near one hundred sixty. A strong dollar helps European exporters on translation, but it tightens global financial conditions. And at one hundred sixty, yen weakness invites the risk of Japanese intervention. So a strong jobs print could lift yields and the dollar together, and that would undercut the relief from oil.
+
+On the US session: the S&P five hundred rose zero point six percent and the Nasdaq one hundred gained one point three, with the week up more than six and eight percent respectively. The VIX dropped nearly eight percent to about twenty-two. That is calmer, but twenty-two is still not complacent. Futures are flat this morning, with Nasdaq futures slightly lower, so the market is pausing.
+
+The AI story is getting more complicated, too. Anthropic shares crossed one hundred dollars. Its CEO is calling for AI legislation, and the UK prime minister warned that AI is at a tipping point and called for global rules. Nvidia is in the spotlight, with its chief heading to Congress over China chip flows, and the company created a compliance chief role. The US also warned about heightened risks from new Chinese rules. So the AI trade has strong fundamentals, as Korea shows, but a growing regulatory overhang. That suggests the risk is less about demand and more about headlines.
+
+Now Europe. Yesterday was quiet. The Stoxx six hundred was flat, the Euro Stoxx fifty up marginally, and the DAX down zero point three percent. Europe has lagged, up only one percent over five days against six percent in the US.
+
+So where are the tailwinds? Falling oil helps airlines, chemicals and transport. Lower yields support real estate and utilities. Copper is up more than two percent, which helps miners. A weaker euro helps exporters.
+
+Headwinds? Energy takes the hit from crude. Gas is the odd one out: TTF rose three percent to about eighty-six euros, so energy-intensive industry isn't getting full relief. And China-exposed names face tougher Beijing policy.
+
+What about positioning? The US tech rally has been crowded, so Europe's semiconductor equipment names could see a sympathy bid from Korea's exports but also carry the most downside if US tech wobbles.
+
+What would change the picture? A hot jobs number, an oil rebound on Gulf escalation, or a regulatory shock in AI.
+
+[pause]
+
+The takeaway: chips carry the market, oil gives it room, and the dollar decides how far it runs.
+
+Briefing over. Go show the market who's boss.
+
+===SHOWNOTES===
+- Korea exports doubled to a record on the chip boom, Kospi up 1.2 percent, up 5.6 percent over five days.
+- Japan Q3 capex up 5.4 percent year on year, Nikkei up 0.5 percent.
+- China split: private PMI slowest in three months, Hang Seng down 0.6 percent, Shanghai down 0.7 percent, plus new outbound investment and robot export curbs.
+- Brent down 6.2 percent to about 89.8 dollars, worst monthly drop since March 2020. Gulf conflict risk remains.
+- Lower oil: relief for airlines, chemicals, consumers. Bund 10-year at 3.31 percent, down 2 basis points. US 10-year at 4.92 percent.
+- Dollar near a 20-month high, EUR/USD 1.089, USD/JPY about 160. Strong US jobs data is the key risk.
+- US: S&P 500 up 0.65 percent, Nasdaq 100 up 1.3 percent, VIX down 7.8 percent to 22.0. Futures flat.
+- AI regulation and Nvidia scrutiny are a headline overhang. TTF gas up 3.2 percent to about 85.8.

@@ -1,0 +1,700 @@
+{
+ "datum": "Friday, 4 December 2026",
+ "maerkte": {
+  "asien": [
+   {
+    "name": "Nikkei 225",
+    "ticker": "^N225",
+    "last": 60175.4883,
+    "as_of": "2026-12-04",
+    "change_pct": -2.33,
+    "change_5d_pct": 2.49
+   },
+   {
+    "name": "Hang Seng",
+    "ticker": "^HSI",
+    "last": 22322.5098,
+    "as_of": "2026-12-04",
+    "change_pct": -0.95,
+    "change_5d_pct": -1.64
+   },
+   {
+    "name": "Shanghai Composite",
+    "ticker": "000001.SS",
+    "last": 3617.4761,
+    "as_of": "2026-12-04",
+    "change_pct": -1.27,
+    "change_5d_pct": 0.3
+   },
+   {
+    "name": "Kospi",
+    "ticker": "^KS11",
+    "last": 5303.4902,
+    "as_of": "2026-12-04",
+    "change_pct": -3.89,
+    "change_5d_pct": 7.89
+   },
+   {
+    "name": "ASX 200",
+    "ticker": "^AXJO",
+    "last": 9161.9004,
+    "as_of": "2026-12-04",
+    "change_pct": 0.44,
+    "change_5d_pct": 3.72
+   }
+  ],
+  "usa": [
+   {
+    "name": "S&P 500",
+    "ticker": "^GSPC",
+    "last": 7405.98,
+    "as_of": "2026-12-03",
+    "change_pct": 0.06,
+    "change_5d_pct": 3.11
+   },
+   {
+    "name": "Nasdaq 100",
+    "ticker": "^NDX",
+    "last": 27610.9902,
+    "as_of": "2026-12-03",
+    "change_pct": 0.89,
+    "change_5d_pct": 6.0
+   },
+   {
+    "name": "S&P 500 Future",
+    "ticker": "ES=F",
+    "last": 7337.0,
+    "as_of": "2026-12-04",
+    "change_pct": -1.06,
+    "change_5d_pct": 0.39
+   },
+   {
+    "name": "Nasdaq Future",
+    "ticker": "NQ=F",
+    "last": 27050.25,
+    "as_of": "2026-12-04",
+    "change_pct": -2.19,
+    "change_5d_pct": 1.07
+   }
+  ],
+  "europa": [
+   {
+    "name": "Euro Stoxx 50",
+    "ticker": "^STOXX50E",
+    "last": 6221.0098,
+    "as_of": "2026-12-03",
+    "change_pct": 0.17,
+    "change_5d_pct": 3.43
+   },
+   {
+    "name": "DAX",
+    "ticker": "^GDAXI",
+    "last": 25812.6797,
+    "as_of": "2026-12-03",
+    "change_pct": 0.04,
+    "change_5d_pct": 2.37
+   },
+   {
+    "name": "Stoxx 600",
+    "ticker": "^STOXX",
+    "last": 656.67,
+    "as_of": "2026-12-03",
+    "change_pct": 0.1,
+    "change_5d_pct": 3.09
+   }
+  ],
+  "zinsen": [
+   {
+    "name": "US 10J Rendite",
+    "ticker": "^TNX",
+    "last": 5.076,
+    "as_of": "2026-12-03",
+    "change_bp": -0.0
+   },
+   {
+    "name": "US 5J Rendite",
+    "ticker": "^FVX",
+    "last": 4.923,
+    "as_of": "2026-12-03",
+    "change_bp": 0.4
+   },
+   {
+    "name": "Bund 2J Rendite",
+    "ticker": "BBSIS.D.I.ZAR.ZI.EUR.S1311.B.A604.R02XX.R.A.A._Z._Z.A",
+    "last": 3.1,
+    "as_of": "2026-12-03",
+    "change_bp": -5.0,
+    "quelle": "Deutsche Bundesbank (Umlaufrendite, Stand Vortag)"
+   },
+   {
+    "name": "Bund 10J Rendite",
+    "ticker": "BBSIS.D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A",
+    "last": 3.32,
+    "as_of": "2026-12-03",
+    "change_bp": -6.0,
+    "quelle": "Deutsche Bundesbank (Umlaufrendite, Stand Vortag)"
+   }
+  ],
+  "rohstoffe": [
+   {
+    "name": "Brent",
+    "ticker": "BZ=F",
+    "last": 89.29,
+    "as_of": "2026-12-04",
+    "change_pct": -3.93,
+    "change_5d_pct": -6.44
+   },
+   {
+    "name": "TTF Gas",
+    "ticker": "TTF=F",
+    "last": 81.45,
+    "as_of": "2026-12-03",
+    "change_pct": -6.95,
+    "change_5d_pct": -6.7
+   },
+   {
+    "name": "Gold",
+    "ticker": "GC=F",
+    "last": 3689.2,
+    "as_of": "2026-12-04",
+    "change_pct": -2.17,
+    "change_5d_pct": 1.36
+   },
+   {
+    "name": "Kupfer",
+    "ticker": "HG=F",
+    "last": 5.565,
+    "as_of": "2026-12-04",
+    "change_pct": -0.94,
+    "change_5d_pct": 0.87
+   }
+  ],
+  "devisen": [
+   {
+    "name": "EUR/USD",
+    "ticker": "EURUSD=X",
+    "last": 1.0814,
+    "as_of": "2026-12-04",
+    "change_pct": -0.27,
+    "change_5d_pct": -1.44
+   },
+   {
+    "name": "USD/JPY",
+    "ticker": "JPY=X",
+    "last": 160.74,
+    "as_of": "2026-12-04",
+    "change_pct": 0.1,
+    "change_5d_pct": 0.92
+   },
+   {
+    "name": "USD/CNY",
+    "ticker": "CNY=X",
+    "last": 6.6672,
+    "as_of": "2026-12-04",
+    "change_pct": 0.1,
+    "change_5d_pct": 0.05
+   }
+  ],
+  "volatilitaet": [
+   {
+    "name": "VIX",
+    "ticker": "^VIX",
+    "last": 18.46,
+    "as_of": "2026-12-03",
+    "change_pct": 0.44,
+    "change_5d_pct": -31.12
+   }
+  ]
+ },
+ "nachrichten": [
+  {
+   "source": "CNBC World",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "time_utc": "2026-12-04T05:34:09+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
+   "summary": "",
+   "time_utc": "2026-12-04T05:18:15+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+   "time_utc": "2026-12-04T05:17:33+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
+   "summary": "",
+   "time_utc": "2026-12-04T05:12:32+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Slower pace of US job growth anticipated in November after October’s surge",
+   "summary": "",
+   "time_utc": "2026-12-04T05:06:24+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "RBI delivers bigger-than-expected rate hike as inflation breaches tolerance band",
+   "summary": "",
+   "time_utc": "2026-12-04T05:03:35+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+   "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+   "time_utc": "2026-12-04T04:57:36+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+   "summary": "Delta will return to Singapore in 2027 with a Seattle route that analysts say could challenge Singapore Airlines for premium travelers.",
+   "time_utc": "2026-12-04T04:14:50+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+   "time_utc": "2026-12-04T03:51:41+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "South Korea's Kospi reverses course to fall after flirting with bull market territory",
+   "summary": "South Korea's Kospi jumped 2.6% Friday, and if intra-day gains hold, it will enter a bull market having gained over 20% from its November low.",
+   "time_utc": "2026-12-04T03:47:54+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
+   "summary": "",
+   "time_utc": "2026-12-04T03:12:19+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+   "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
+   "time_utc": "2026-12-04T02:48:30+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+   "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+   "time_utc": "2026-12-04T02:34:00+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "summary": "",
+   "time_utc": "2026-12-04T02:24:34+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+   "time_utc": "2026-12-04T02:13:48+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Chinese cybersecurity stocks surge amid growing fears about data security",
+   "summary": "",
+   "time_utc": "2026-12-04T02:01:02+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+   "summary": "",
+   "time_utc": "2026-12-04T02:00:40+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+   "time_utc": "2026-12-04T01:57:58+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+   "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+   "time_utc": "2026-12-04T01:49:17+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "China’s central bank to assess AI impact, keep policy supportive",
+   "summary": "",
+   "time_utc": "2026-12-04T01:48:41+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+   "time_utc": "2026-12-04T01:45:00+00:00"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Indonesia central bank remains in the market to stabilise rupiah after new record low",
+   "summary": "",
+   "time_utc": "2026-12-04T01:43:12+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "time_utc": "2026-12-04T01:30:00+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+   "time_utc": "2026-12-04T00:38:44+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+   "summary": "Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate",
+   "time_utc": "2026-12-04T00:17:00+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+   "summary": "Amazon and Nvidia are expanding access to open AI models as U.S. companies compete for developers amid growing traction for Chinese rivals.",
+   "time_utc": "2026-12-03T23:53:46+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+   "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+   "time_utc": "2026-12-03T23:23:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "time_utc": "2026-12-03T23:15:00+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "summary": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+   "time_utc": "2026-12-03T23:12:17+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+   "time_utc": "2026-12-03T23:00:00+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "summary": "Trump said the pair discussed the economy and the labor market.",
+   "time_utc": "2026-12-03T22:50:01+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+   "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+   "time_utc": "2026-12-03T22:45:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+   "summary": "AI is coming for encryption, and the fix will be costly.",
+   "time_utc": "2026-12-03T22:26:00+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+   "time_utc": "2026-12-03T22:08:09+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Bitcoin drops 12% as quantum security worries grow",
+   "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+   "time_utc": "2026-12-03T21:49:33+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Anthropic rises 8%, closing above $111.50 debut price",
+   "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+   "time_utc": "2026-12-03T21:40:08+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+   "summary": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
+   "time_utc": "2026-12-03T21:39:00+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+   "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
+   "time_utc": "2026-12-03T20:59:41+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+   "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+   "time_utc": "2026-12-03T20:55:47+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+   "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+   "time_utc": "2026-12-03T20:11:59+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+   "time_utc": "2026-12-03T19:55:57+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
+   "time_utc": "2026-12-03T19:08:31+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Billionaire family offices bet on robotics startups outside the U.S.",
+   "summary": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
+   "time_utc": "2026-12-03T18:33:23+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+   "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+   "time_utc": "2026-12-03T15:00:11+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Tech companies give markets a scare about encryption. What investors need to know",
+   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "time_utc": "2026-12-03T14:13:57+00:00"
+  },
+  {
+   "source": "CNBC Earnings",
+   "title": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+   "summary": "What makes Salesforce stock so incredibly frustrating is that the quarter was actually pretty good.",
+   "time_utc": "2026-12-03T14:07:48+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "Buffett's best advice for most individual investors",
+   "summary": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
+   "time_utc": "2026-12-03T13:46:23+00:00"
+  },
+  {
+   "source": "CNBC World",
+   "title": "What will happen to Warren Buffett’s $158 billion fortune?",
+   "summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
+   "time_utc": "2026-12-03T12:59:57+00:00"
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Australia eyes third-largest winter crop despite El Nino, fertilizer woes",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "India central bank raises rates by half a percentage point as inflation bites",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Chinese tech giants pitch AI surveillance tools to global police",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan's Terumo takes on medtech giants with blood vessel imaging",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Philippines' Sara Duterte takes stand as impeachment trial nears end",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "South Korea's rise poses a question: Can Japan accept an equal partner?",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "China's carbide cutting tool exports to Japan double amid tungsten curbs",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "China's Neolix becomes first to test robovan in Europe",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Vietnam's first foreign-backed hyperscale data center breaks ground",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Jensen Huang's Senate testimony: Key takeaways and what's next",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan hotel rates reach new high as visitors explore country",
+   "summary": "",
+   "time_utc": null
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "China's warm welcome of Kim Jong Un masks power plays over Russia",
+   "summary": "",
+   "time_utc": null
+  }
+ ],
+ "earnings": [],
+ "sensitivitaeten": {
+  "hinweis": "Historische Daumenregel aus Tagesdaten, keine Prognose der Eröffnung.",
+  "faktoren_heute": {
+   "Nikkei": -2.37,
+   "Hang Seng": -0.94,
+   "Kospi": -3.89,
+   "S&P 500 (Vortag)": 0.06,
+   "Brent (Vortag)": -2.51,
+   "US 10J Rendite (Vortag)": -0.0,
+   "USD/JPY (Vortag)": -0.08
+  },
+  "faktoren_einheit": "Renditen in %, Renditeänderungen in bp",
+  "ergebnisse": [
+   {
+    "ziel": "Rohstoffe vs. Markt",
+    "erwarteter_effekt_bp": -58.0,
+    "treiber": [
+     {
+      "faktor": "Hang Seng",
+      "effekt_bp": -22.0,
+      "t_stat": 7.3
+     }
+    ],
+    "r2": 0.1
+   },
+   {
+    "ziel": "Technologie vs. Markt",
+    "erwarteter_effekt_bp": -58.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": -26.0,
+      "t_stat": 3.4
+     }
+    ],
+    "r2": 0.07
+   },
+   {
+    "ziel": "Gesundheit vs. Markt",
+    "erwarteter_effekt_bp": 48.0,
+    "treiber": [
+     {
+      "faktor": "Kospi",
+      "effekt_bp": 23.0,
+      "t_stat": -3.4
+     }
+    ],
+    "r2": 0.08
+   },
+   {
+    "ziel": "Stoxx 600 (gesamt)",
+    "erwarteter_effekt_bp": -45.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": -32.0,
+      "t_stat": 6.1
+     }
+    ],
+    "r2": 0.22
+   },
+   {
+    "ziel": "Telekom vs. Markt",
+    "erwarteter_effekt_bp": 39.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": 31.0,
+      "t_stat": -4.8
+     }
+    ],
+    "r2": 0.08
+   },
+   {
+    "ziel": "Industrie vs. Markt",
+    "erwarteter_effekt_bp": -29.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": -18.0,
+      "t_stat": 4.1
+     }
+    ],
+    "r2": 0.07
+   },
+   {
+    "ziel": "Versorger vs. Markt",
+    "erwarteter_effekt_bp": 22.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": 25.0,
+      "t_stat": -3.8
+     },
+     {
+      "faktor": "Kospi",
+      "effekt_bp": -17.0,
+      "t_stat": 2.3
+     }
+    ],
+    "r2": 0.07
+   },
+   {
+    "ziel": "Immobilien vs. Markt",
+    "erwarteter_effekt_bp": 21.0,
+    "treiber": [
+     {
+      "faktor": "Nikkei",
+      "effekt_bp": 25.0,
+      "t_stat": -3.8
+     }
+    ],
+    "r2": 0.05
+   },
+   {
+    "ziel": "Luxus vs. Markt",
+    "erwarteter_effekt_bp": 0.0,
+    "treiber": [
+     {
+      "faktor": "Hang Seng",
+      "effekt_bp": -17.0,
+      "t_stat": 4.7
+     }
+    ],
+    "r2": 0.04
+   }
+  ]
+ }
+}

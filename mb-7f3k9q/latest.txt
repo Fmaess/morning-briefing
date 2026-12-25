@@ -1,0 +1,39 @@
+MORNING BRIEFING – Friday, 4 December 2026
+
+It's Friday, champ! One more session, then the weekend.
+
+Today's thesis: the AI trade just got a scare, and the market is trying to price it through rates, oil and a very crowded tape, but that mix leaves Europe looking more defensive than the headline moves suggest.
+
+Start in Asia. The Kospi fell three point nine percent, the Nikkei two point three, the Hang Seng nearly one, Shanghai one point three. Sounds like a rout. But look at the setup. The Kospi had gained more than twenty percent from its November low and was flirting with bull market territory, up two point six percent at one point this morning, before it reversed. It is still up almost eight percent over five days. So this is a sharp reversal of a huge run, not a slow bleed.
+
+Here's the trigger. Wall Street's AI leaders ran hard, the Nasdaq 100 up six percent on the week. But overnight the headlines turned: encryption fears, with bitcoin down twelve percent on quantum-security worries, and Jensen Huang getting rough treatment from senators of both parties. One estimate says roughly four dollars in every ten in the S&P 500 rides on the AI buildout. So Nasdaq futures are down two point two percent, S&P futures down one.
+
+
+
+Now the tension. The VIX is only eighteen point five, down over thirty percent in five days. Options traders are piling into year-end melt-up bets, according to Susquehanna. Calm volatility, crowded bullish positioning, and concentrated exposure. So when a wobble arrives, there is little cushion. That's why Korea and Japan, heavy in chips and hardware, took the hit.
+
+Now rates, because that's where it gets complicated. The US ten-year yield sits at five point one percent, and the dollar is heading for a sixth straight weekly gain on bets that the Fed tightens. The euro-dollar rate is one point zero eight, down one point four percent on the week. And India surprised this morning with a fifty basis point hike as inflation hit six percent. So the world is not in an easing mood. High yields squeeze long-duration tech valuations, and that makes an AI scare hurt more.
+
+But there is relief on the other side. Brent fell almost four percent to eighty-nine dollars, and European gas dropped seven percent to about eighty-one euros. Bund yields fell too, the ten-year down six basis points to three point three percent. So for Europe, cheaper energy and lower yields ease margin and funding pressure, especially for small and mid caps, and that cushions the growth outlook. Gold fell two percent as well, so this isn't a classic flight to safety. It looks more like de-grossing, with investors cutting exposure across the board.
+
+Earnings: nothing reported since yesterday. The nearest read is Salesforce, where the quarter was good but guidance wasn't perfect, and an analyst cut the price target. The lesson is that in a crowded market, good isn't good enough. And Moody's downgraded Nike on a prolonged turnaround and pressure in Greater China, a reminder that Chinese consumer demand is still soft.
+
+So, Europe today. Yesterday the Stoxx 600 barely moved, up point one percent, after a three percent week. Historically, the model points to a weaker open, about forty-five basis points lower, driven mostly by the Nikkei. That's a rule of thumb, not a forecast. On days like this, technology and industrials have tended to lag. Health care, telecoms, utilities and real estate have tended to outperform. Health care in particular tends to do well when Korea sells off. The logic is rotation into stable cash flows, and lower Bund yields help the bond proxies like utilities and property.
+
+But is this positioning or a structural shift? I'd lean toward positioning. After a huge week, a drop in risk appetite looks like profit-taking, not a change in allocation. What would change that? A weak US jobs number could revive the growth fear, while a hot one feeds Fed tightening bets and pressures valuations further. Either way, the data matters today.
+
+
+
+The take-away: the AI scare is real, but cheaper oil and lower Bund yields mean Europe gets to play defense with a cushion.
+
+That's the last briefing of the week. Have a great weekend, champ.
+
+KEY POINTS
+- Dominant chain: AI and encryption scare, Huang hearing, bitcoin down twelve percent, then Asian tech selloff (Kospi minus three point nine percent, Nikkei minus two point three percent), Nasdaq futures minus two point two percent.
+- Crowding: VIX at 18.5, down thirty-one percent in five days; options traders positioned for a year-end melt-up; about forty percent of the S&P 500 tied to AI buildout (one estimate).
+- Rates: US ten-year about 5.1 percent; dollar on a sixth weekly gain on Fed tightening bets; RBI hiked fifty basis points; EUR/USD 1.08.
+- Europe cushion: Brent 89.3 dollars (minus three point nine percent), TTF 81.5 (minus seven percent), Bund ten-year 3.32 percent (minus six basis points).
+- Gold down two point two percent, which points to de-grossing rather than safe-haven buying.
+- Sensitivity model (historical rule of thumb): Stoxx 600 about minus forty-five basis points; tech minus fifty-eight; industrials minus twenty-nine; health care plus forty-eight; telecoms plus thirty-nine; utilities plus twenty-two; real estate plus twenty-one. Low R-squared.
+- Earnings: none since yesterday; Salesforce target cut despite a good quarter; Moody's cut Nike to A3 on China pressure.
+- Watch today: US November jobs data, expected slower after October's surge.
